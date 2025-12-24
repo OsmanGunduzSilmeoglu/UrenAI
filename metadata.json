@@ -1,0 +1,7 @@
+{
+  "name": "Uren AI - Akıllı Tarım Danışmanı",
+  "description": "Yapay zeka destekli, coğrafi konum tabanlı interaktif tarımsal danışmanlık platformu. Çiftçiler için verimlilik ve sürdürülebilirlik çözümleri sunar.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
